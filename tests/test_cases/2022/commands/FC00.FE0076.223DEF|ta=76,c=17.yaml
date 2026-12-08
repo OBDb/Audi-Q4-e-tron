@@ -7,8 +7,8 @@ test_cases:
     Q4ETRON_SOC_FC00: 66.5
   response: 17FE007605623DEF19FA
 - expected_values:
-    Q4ETRON_SOC_FC00: 72
-  response: 17FE007605623DEF1C20
+    Q4ETRON_SOC_FC00: 84.5
+  response: 17FE007605623DEF2102
 - expected_values:
-    Q4ETRON_SOC_FC00: 76
-  response: 17FE007605623DEF1DB0
+    Q4ETRON_SOC_FC00: 90
+  response: 17FE007605623DEF2328
