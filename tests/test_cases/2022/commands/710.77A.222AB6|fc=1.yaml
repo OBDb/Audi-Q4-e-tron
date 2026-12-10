@@ -21,6 +21,11 @@ test_cases:
     77A100A622AB6008200
     77A2182000000AAAAAA
 - expected_values:
+    Q4ETRON_RANGE: 185
+  response: |-
+    77A100A622AB600B900
+    77A21B900001EAAAAAA
+- expected_values:
     Q4ETRON_RANGE: 240
   response: |-
     77A100A622AB600F000
@@ -40,8 +45,3 @@ test_cases:
   response: |-
     77A100A622AB6010001
     77A2100000000AAAAAA
-- expected_values:
-    Q4ETRON_RANGE: 292
-  response: |-
-    77A100A622AB6012401
-    77A212400001EAAAAAA
