@@ -39,7 +39,7 @@ test_cases:
     Q4ETRON_RANGE: 255
   response: |-
     77A100A622AB600FF00
-    77A21FF00001CAAAAAA
+    77A21FF00001AAAAAAA
 - expected_values:
     Q4ETRON_RANGE: 256
   response: |-
