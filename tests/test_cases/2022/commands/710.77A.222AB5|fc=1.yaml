@@ -6,6 +6,16 @@ test_cases:
     77A100D622AB500BD00
     77A210000BD00000000
 - expected_values:
+    Q4ETRON_RANGE_EST_CAN: 190
+  response: |-
+    77A100D622AB500BE00
+    77A210000BE00000000
+- expected_values:
+    Q4ETRON_RANGE_EST_CAN: 194
+  response: |-
+    77A100D622AB500C200
+    77A210000C200000000
+- expected_values:
     Q4ETRON_RANGE_EST_CAN: 243
   response: |-
     77A100D622AB500F300

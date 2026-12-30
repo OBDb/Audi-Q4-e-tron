@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     Q4ETRON_CHRGR_DUR_TOTAL: 220554
   response: 7AE076215EE00035D8A
+- expected_values:
+    Q4ETRON_CHRGR_DUR_TOTAL: 220579
+  response: 7AE076215EE00035DA3

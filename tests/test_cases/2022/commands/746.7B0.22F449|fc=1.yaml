@@ -4,6 +4,9 @@ test_cases:
     Q4ETRON_APP_D: 0
   response: 7B00462F44900
 - expected_values:
+    Q4ETRON_APP_D: 1.17647
+  response: 7B00462F44903
+- expected_values:
     Q4ETRON_APP_D: 54.5098
   response: 7B00462F4498B
 - expected_values:

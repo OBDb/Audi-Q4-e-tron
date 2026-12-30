@@ -4,5 +4,5 @@ test_cases:
     Q4ETRON_HVAUX_PWR: 0.2
   response: 17FE0076056203640002
 - expected_values:
-    Q4ETRON_HVAUX_PWR: 1.5
-  response: 17FE007605620364000F
+    Q4ETRON_HVAUX_PWR: 4.5
+  response: 17FE007605620364002D

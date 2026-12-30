@@ -10,5 +10,11 @@ test_cases:
     Q4ETRON_OBC_HIGH_V_OUTPUT: 370.2
   response: 7AE05621DA70E76
 - expected_values:
+    Q4ETRON_OBC_HIGH_V_OUTPUT: 372.9
+  response: 7AE05621DA70E91
+- expected_values:
+    Q4ETRON_OBC_HIGH_V_OUTPUT: 375.1
+  response: 7AE05621DA70EA7
+- expected_values:
     Q4ETRON_OBC_HIGH_V_OUTPUT: 385.7
   response: 7AE05621DA70F11

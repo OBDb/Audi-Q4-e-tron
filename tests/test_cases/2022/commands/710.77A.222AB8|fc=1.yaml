@@ -6,6 +6,16 @@ test_cases:
     77A100B622AB8000005
     77A21AA00000000AAAA
 - expected_values:
+    Q4ETRON_HVBAT_KWH: 36.525
+  response: |-
+    77A100B622AB8000005
+    77A21B500000000AAAA
+- expected_values:
+    Q4ETRON_HVBAT_KWH: 36.9
+  response: |-
+    77A100B622AB8000005
+    77A21C400000000AAAA
+- expected_values:
     Q4ETRON_HVBAT_KWH: 45.925
   response: |-
     77A100B622AB8000007
