@@ -1,6 +1,12 @@
 command_id: 746.7B0.220800|fc=1
 test_cases:
 - expected_values:
+    Q4ETRON_AC_COMPRESSOR_PWR_ACT: 0
+  response: |-
+    7B0100E620800100000
+    7B02100000000006100
+    7B02249AAAAAAAAAAAA
+- expected_values:
     Q4ETRON_AC_COMPRESSOR_PWR_ACT: 552
   response: |-
     7B0100E620800510D80

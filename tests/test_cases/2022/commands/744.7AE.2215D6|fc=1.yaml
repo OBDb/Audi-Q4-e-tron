@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     Q4ETRON_CHRGR_EFFICIENCY: 75
   response: 7AE046215D600
+- expected_values:
+    Q4ETRON_CHRGR_EFFICIENCY: 84.3
+  response: 7AE046215D65D
+- expected_values:
+    Q4ETRON_CHRGR_EFFICIENCY: 84.4
+  response: 7AE046215D65E

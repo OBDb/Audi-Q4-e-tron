@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     Q4ETRON_OBC_HVDC_C: 0
   response: 7AE0562103D0000
+- expected_values:
+    Q4ETRON_OBC_HVDC_C: 6.9
+  response: 7AE0562103D0045
+- expected_values:
+    Q4ETRON_OBC_HVDC_C: 7.1
+  response: 7AE0562103D0047
