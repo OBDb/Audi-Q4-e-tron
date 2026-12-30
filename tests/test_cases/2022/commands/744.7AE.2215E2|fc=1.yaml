@@ -4,6 +4,9 @@ test_cases:
     Q4ETRON_CHRGR_COOLANT_T: 19
   response: 7AE046215E23B
 - expected_values:
+    Q4ETRON_CHRGR_COOLANT_T: 20
+  response: 7AE046215E23C
+- expected_values:
     Q4ETRON_CHRGR_COOLANT_T: 23
   response: 7AE046215E23F
 - expected_values:

@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     Q4ETRON_HVBAT_MOD_T_18: 15.625
   response: 17FE007B0562742601BD
+- expected_values:
+    Q4ETRON_HVBAT_MOD_T_18: 87.75
+  response: 17FE007B0562742603FE

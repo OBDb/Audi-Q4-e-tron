@@ -1,6 +1,13 @@
 command_id: 746.7B0.224EEF|fc=1
 test_cases:
 - expected_values:
+    Q4ETRON_AC_REFRIG_P_SENS1: 0.8184
+    Q4ETRON_AC_REFRIG_T_SENS1: 11.3
+    Q4ETRON_AC_REFRIG_T_SENS1_INT: 13.8
+  response: |-
+    7B0100D624EEF005D02
+    7B02101021A00000000
+- expected_values:
     Q4ETRON_AC_REFRIG_P_SENS1: 36.0272
   response: |-
     7B0100D624EEF0FFE0F
