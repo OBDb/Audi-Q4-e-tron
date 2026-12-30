@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     Q4ETRON_HVAUX_I: 2.56
   response: 17FE0076056203600100
+- expected_values:
+    Q4ETRON_HVAUX_I: 11.03
+  response: 17FE007605620360044F

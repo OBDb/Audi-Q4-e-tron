@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     Q4ETRON_OBC_V_PROX_A: 4444
   response: 7AE05621525115C
+- expected_values:
+    Q4ETRON_OBC_V_PROX_A: 4649
+  response: 7AE056215251229
