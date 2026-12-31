@@ -1,6 +1,12 @@
 command_id: 710.77A.222AB4|fc=1
 test_cases:
 - expected_values:
+    Q4ETRON_HVBAT_CSMP_AVG_INT: 56
+    Q4ETRON_RANGE_RESERVE_EST: 170
+  response: |-
+    77A100D622AB4000000
+    77A21AA000000000038
+- expected_values:
     Q4ETRON_HVBAT_CSMP_AVG_INT: 57
     Q4ETRON_RANGE_RESERVE_EST: 189
   response: |-
