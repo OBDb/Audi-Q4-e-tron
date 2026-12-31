@@ -1,6 +1,10 @@
 command_id: FC00.FE007B.221E0F|ta=7B,c=17
 test_cases:
 - expected_values:
+    Q4ETRON_HVBAT_T_MIN: 6.625
+    Q4ETRON_HVBAT_T_MIN_ID: 8
+  response: 17FE007B07621E0F01A80008
+- expected_values:
     Q4ETRON_HVBAT_T_MIN: 12.5
     Q4ETRON_HVBAT_T_MIN_ID: 4
   response: 17FE007B07621E0F03200004

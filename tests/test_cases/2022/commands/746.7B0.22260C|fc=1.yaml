@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     Q4ETRON_FRONT_LEFT_DEFL_T: 41.958
   response: 7B00462260C7E
+- expected_values:
+    Q4ETRON_FRONT_LEFT_DEFL_T: 51.282
+  response: 7B00462260C9A
