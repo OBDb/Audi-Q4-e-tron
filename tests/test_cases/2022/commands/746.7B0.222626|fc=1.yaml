@@ -7,5 +7,8 @@ test_cases:
     Q4ETRON_FRONT_RIGHT_T_FLAP_ACT: 54.5
   response: 7B00662262600866D
 - expected_values:
+    Q4ETRON_FRONT_RIGHT_T_FLAP_ACT: 72.5
+  response: 7B00662262600A591
+- expected_values:
     Q4ETRON_FRONT_RIGHT_T_FLAP_ACT: 98
   response: 7B00662262600CEC4

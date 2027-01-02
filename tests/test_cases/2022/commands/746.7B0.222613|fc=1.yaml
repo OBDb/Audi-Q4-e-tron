@@ -4,6 +4,9 @@ test_cases:
     Q4ETRON_HVAC_IAT: 29.9
   response: 7B005622613012B
 - expected_values:
+    Q4ETRON_HVAC_IAT: 32
+  response: 7B0056226130140
+- expected_values:
     Q4ETRON_HVAC_IAT: 32.1
   response: 7B0056226130141
 - expected_values:

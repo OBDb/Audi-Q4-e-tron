@@ -42,3 +42,10 @@ test_cases:
   response: |-
     77A1008622A53960226
     77A2102E1AAAAAAAAAA
+- expected_values:
+    Q4ETRON_DCDC_I: 28
+    Q4ETRON_DCDC_I_RSV: 239
+    Q4ETRON_DCDC_V_LOW: 15.2
+  response: |-
+    77A1008622A5398021B
+    77A2102EEAAAAAAAAAA

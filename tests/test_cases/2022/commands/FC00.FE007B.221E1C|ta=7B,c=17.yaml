@@ -1,6 +1,9 @@
 command_id: FC00.FE007B.221E1C|ta=7B,c=17
 test_cases:
 - expected_values:
+    Q4ETRON_HVBAT_I_LIM_DSCH: 561.2
+  response: 17FE007B05621E1C0AF6
+- expected_values:
     Q4ETRON_HVBAT_I_LIM_DSCH: 620.4
   response: 17FE007B05621E1C0C1E
 - expected_values:
