@@ -1,6 +1,11 @@
 command_id: 710.77A.222AB5|fc=1
 test_cases:
 - expected_values:
+    Q4ETRON_RANGE_EST_CAN: 147
+  response: |-
+    77A100D622AB5009300
+    77A2100009300000000
+- expected_values:
     Q4ETRON_RANGE_EST_CAN: 189
   response: |-
     77A100D622AB500BD00

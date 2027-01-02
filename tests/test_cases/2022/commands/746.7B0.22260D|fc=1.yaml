@@ -7,5 +7,8 @@ test_cases:
     Q4ETRON_FRONT_RIGHT_DEFL_T: 41.958
   response: 7B00462260D7E
 - expected_values:
+    Q4ETRON_FRONT_RIGHT_DEFL_T: 46.62
+  response: 7B00462260D8C
+- expected_values:
     Q4ETRON_FRONT_RIGHT_DEFL_T: 49.284
   response: 7B00462260D94

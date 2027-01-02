@@ -1,20 +1,20 @@
 command_id: 710.77A.222AB6|fc=1
 test_cases:
 - expected_values:
-    Q4ETRON_RANGE: 101
+    Q4ETRON_RANGE: 100
   response: |-
-    77A100A622AB6006500
-    77A2165000018AAAAAA
+    77A100A622AB6006400
+    77A2164000014AAAAAA
 - expected_values:
     Q4ETRON_RANGE: 111
   response: |-
     77A100A622AB6006F00
-    77A216F000018AAAAAA
+    77A216F000014AAAAAA
 - expected_values:
     Q4ETRON_RANGE: 112
   response: |-
     77A100A622AB6007000
-    77A2170000018AAAAAA
+    77A2170000014AAAAAA
 - expected_values:
     Q4ETRON_RANGE: 130
   response: |-

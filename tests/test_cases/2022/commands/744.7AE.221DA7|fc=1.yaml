@@ -1,6 +1,9 @@
 command_id: 744.7AE.221DA7|fc=1
 test_cases:
 - expected_values:
+    Q4ETRON_OBC_HIGH_V_OUTPUT: 357.3
+  response: 7AE05621DA70DF5
+- expected_values:
     Q4ETRON_OBC_HIGH_V_OUTPUT: 366.5
   response: 7AE05621DA70E51
 - expected_values:
